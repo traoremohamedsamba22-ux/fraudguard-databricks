@@ -45,7 +45,7 @@ Isolation Forest considers 13 features together. The model was fitted on a sampl
 
 These results come from synthetic transactions. Before using the model on live payments, validate it against recent labeled data, measure false positives and confirm that investigators can handle the expected daily queue.
 
-## Contributors
+## Contributor
 
 - Traoré Mohamed Samba
-- Alassane Yeo
+
